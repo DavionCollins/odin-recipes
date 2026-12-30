@@ -4,22 +4,29 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Odin Recipes</title>
+    <link rel="stylesheet" href="styles/index.css" />
   </head>
   <body>
     <h1>Odin Recipes</h1>
-    <img src="pasta_img.jpg" alt="Pasta" style="width: 100px; height: 100px" />
-    <img src="steak.jpg" alt="Steak" style="width: 100px; height: 100px" />
-    <img src="pizza.jpg" alt="Pizza" style="width: 100px; height: 100px" />
+    <div class="images__container">
+      <img
+        src="pasta_img.jpg"
+        alt="Pasta"
+        style="width: 100px; height: 100px"
+      />
+      <img src="steak.jpg" alt="Steak" style="width: 100px; height: 100px" />
+      <img src="pizza.jpg" alt="Pizza" style="width: 100px; height: 100px" />
+    </div>
     <div>
-      <ul>
-        <li>
+      <ul class="recipes__links">
+        <li class="recipes__link">
           <a href="recipes/pasta.html">Pasta</a>
         </li>
 
-        <li>
+        <li class="recipes__link">
           <a href="recipes/steak.html">Steak</a>
         </li>
-        <li>
+        <li class="recipes__link">
           <a href="recipes/pizza.html">Pizza</a>
         </li>
       </ul>
